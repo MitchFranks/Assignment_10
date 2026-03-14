@@ -1,0 +1,29 @@
+/* ===== Global Styles =====
+   These styles apply to the entire page. They set up the base font,
+   colors, and layout that all components inherit. */
+
+/* CSS custom properties (variables) — defined once, used everywhere.
+   Access them with var(--variable-name) */
+:root {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #213547;
+  background-color: #f0f2f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reset default margin on body and set up a flex layout
+   so the content is properly centered */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Make the root div take up the full width */
+#root {
+  width: 100%;
+}
